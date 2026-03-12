@@ -1,0 +1,401 @@
+[
+  {
+    "faculty": "情報科学部",
+    "department": "計算機科学プログラム",
+    "totalCredits": 127,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 89,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 89, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "情報科学部",
+    "department": "データ科学プログラム",
+    "totalCredits": 127,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 89,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 89, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "情報科学部",
+    "department": "知能科学プログラム",
+    "totalCredits": 127,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 89,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 89, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "総合科学部",
+    "department": "*",
+    "totalCredits": 130,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 92,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 92, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "文学部",
+    "department": "*",
+    "totalCredits": 130,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 92,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 92, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "教育学部",
+    "department": "*",
+    "totalCredits": 140,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 80,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 80, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      },
+      {
+        "groupLabel": "教職専門科目",
+        "totalRequired": 22,
+        "requirements": [
+          { "label": "教職科目", "requiredCredits": 22, "matchCategories": ["教職専門科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "法学部",
+    "department": "*",
+    "totalCredits": 130,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 92,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 92, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "経済学部",
+    "department": "*",
+    "totalCredits": 130,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 92,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 92, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "理学部",
+    "department": "*",
+    "totalCredits": 132,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 94,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 94, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "医学部",
+    "department": "*",
+    "totalCredits": 188,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 150,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 150, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "歯学部",
+    "department": "*",
+    "totalCredits": 188,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 150,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 150, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "薬学部",
+    "department": "*",
+    "totalCredits": 186,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 148,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 148, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "工学部",
+    "department": "*",
+    "totalCredits": 136,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 98,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 98, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  },
+  {
+    "faculty": "生物生産学部",
+    "department": "*",
+    "totalCredits": 132,
+    "groups": [
+      {
+        "groupLabel": "教養教育科目",
+        "totalRequired": 38,
+        "requirements": [
+          { "label": "平和科目", "requiredCredits": 2, "matchCategories": ["平和科目"] },
+          { "label": "大学教育入門", "requiredCredits": 2, "matchCategories": ["大学教育入門"] },
+          { "label": "領域科目", "requiredCredits": 8, "matchCategories": ["教養教育科目（昼）", "教養教育科目（夜）", "領域科目"] },
+          { "label": "外国語科目", "requiredCredits": 8, "matchCategories": ["外国語科目"] },
+          { "label": "情報・データサイエンス科目", "requiredCredits": 4, "matchCategories": ["情報・データサイエンス科目"] },
+          { "label": "健康スポーツ科目", "requiredCredits": 2, "matchCategories": ["健康スポーツ科目"] },
+          { "label": "社会連携科目", "requiredCredits": 2, "matchCategories": ["社会連携科目"] },
+          { "label": "基盤科目", "requiredCredits": 10, "matchCategories": ["基盤科目"] }
+        ]
+      },
+      {
+        "groupLabel": "専門教育科目",
+        "totalRequired": 94,
+        "requirements": [
+          { "label": "専門科目", "requiredCredits": 94, "matchCategories": ["専門教育科目", "専門的教育科目"] }
+        ]
+      }
+    ]
+  }
+]
